@@ -1,61 +1,292 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevSpace - Home</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <meta name="description" content="DevSpace keeps development projects, tasks and team progress in one clear workspace.">
+
+    <title>DevSpace | A clearer way to work</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h2>DevSpace</h2>
+    
+    <header class="site-header landing-header">
 
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="login.html">Login</a></li>
-                <li><a href="signup.html">Sign Up</a></li>
-            </ul>
+        <a class="brand" href="index.html">
+            <span class="brand-mark">D</span>
+            <span>DevSpace</span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+
+            <a href="login.html">Log in</a>
+
+            <a class="nav-register" href="register.html">
+                Get started
+            </a>
+
         </nav>
+
     </header>
 
+
+    
     <main>
-        <section>
-            <h1>Build Projects. Work Together.</h1>
 
-            <p>
-                DevSpace is a collaborative workspace
-                designed for software development teams.
-            </p>
+        
+        <section class="landing-hero">
 
-            <a href="login.html">Get Started</a>
-            <a href="signup.html">Create Account</a>
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    A calmer workspace for development teams
+                </p>
+
+                <h1>
+                    Keep every project moving.
+                </h1>
+
+                <p class="hero-description">
+                    DevSpace brings projects, tasks and team progress
+                    into one clear place, so everyone knows what is
+                    happening and what comes next.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button button-primary" href="register.html">
+                        Get started <span aria-hidden="true">→</span>
+                    </a>
+
+                    <a class="text-link" href="login.html">
+                        Log in
+                    </a>
+
+                </div>
+
+                <p class="hero-caption">
+                    For small teams who want to spend less time
+                    chasing updates.
+                </p>
+
+            </div>
+
+
+        
+            <aside class="hero-preview" aria-label="Client portal project workspace preview">
+
+                <div class="preview-heading">
+
+                    <div>
+                        <span class="preview-label">
+                            PROJECT WORKSPACE
+                        </span>
+
+                        <h2>Client portal</h2>
+                    </div>
+
+                    <span class="status-pill status-active">
+                        In progress
+                    </span>
+
+                </div>
+
+                <p class="preview-description">
+                    A shared view of the team's next steps.
+                </p>
+
+
+                
+                <div class="preview-progress">
+
+                    <div>
+                        <span>Project progress</span>
+                        <strong>68%</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <span style="width: 68%"></span>
+                    </div>
+
+                </div>
+
+
+                <div class="preview-divider"></div>
+
+
+            
+                <div class="preview-task-row">
+
+                    <div class="preview-task-icon">
+                        01
+                    </div>
+
+                    <div class="preview-task-copy">
+
+                        <strong>Review sign-in flow</strong>
+
+                        <span>Jamie Carter · Due Dec 4</span>
+
+                    </div>
+
+                    <span class="task-state">
+                        In progress
+                    </span>
+
+                </div>
+
+
+                
+                <div class="preview-task-row">
+
+                    <div class="preview-task-icon preview-icon-accent">
+                        02
+                    </div>
+
+                    <div class="preview-task-copy">
+
+                        <strong>Update project cards</strong>
+
+                        <span>Alex Morgan · Due Dec 7</span>
+
+                    </div>
+
+                    <span class="task-state task-state-accent">
+                        To do
+                    </span>
+
+                </div>
+
+
+                
+                <div class="preview-footer">
+
+                    <div class="avatar-stack" aria-label="Alex Morgan and Jamie Carter">
+
+                        <span>AM</span>
+                        <span>JC</span>
+
+                    </div>
+
+                    <span>
+                        2 teammates working on this project
+                    </span>
+
+                </div>
+
+            </aside>
+
         </section>
 
-        <section>
-            <h2>Everything Your Team Needs</h2>
 
-            <article>
-                <h3>Project Management</h3>
-                <p>Organize and manage your development projects.</p>
-            </article>
+        
+        <section class="landing-features">
 
-            <article>
-                <h3>Task Management</h3>
-                <p>Keep track of tasks, priorities and progress.</p>
-            </article>
+            <div class="landing-section-heading">
 
-            <article>
-                <h3>Team Collaboration</h3>
-                <p>Work together and share development progress.</p>
-            </article>
+                <p class="eyebrow">
+                    One place to stay in sync
+                </p>
+
+                <h2>
+                    Make the work easier to follow.
+                </h2>
+
+                <p class="muted">
+                    A simple structure helps the team move
+                    from ideas to finished work.
+                </p>
+
+            </div>
+
+
+            <div class="feature-row">
+
+                <article class="feature-card">
+
+                    <span class="feature-number">01</span>
+
+                    <h3>Projects have a home</h3>
+
+                    <p>
+                        Keep the purpose, team and current progress
+                        together for each project.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">02</span>
+
+                    <h3>Tasks have an owner</h3>
+
+                    <p>
+                        Give each piece of work a clear person,
+                        status and due date.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">03</span>
+
+                    <h3>Progress stays visible</h3>
+
+                    <p>
+                        See what is planned, in progress and finished
+                        without chasing updates.
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
+
+
+    
+        <section class="landing-cta">
+
+            <div>
+
+                <p class="eyebrow">
+                    A better view of the work
+                </p>
+
+                <h2>Start with one project.</h2>
+
+                <p class="muted">
+                    Bring its tasks and teammates into DevSpace,
+                    then build from there.
+                </p>
+
+            </div>
+
+            <a class="button button-primary" href="register.html">
+                Get started <span aria-hidden="true">→</span>
+            </a>
+
+        </section>
+
     </main>
 
-    <footer>
-        <p>&copy; 2026 DevSpace. All rights reserved.</p>
+
+    
+    <footer class="site-footer">
+
+        <span>DevSpace</span>
+
     </footer>
 
 </body>
