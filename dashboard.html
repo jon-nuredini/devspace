@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="css/dashboard.css">
 </head>
 <body>
-    <div class="app-layout">
+  <div class="app-layout">
     <aside class="app-sidebar">
       <a class="brand" href="index.html"><span class="brand-mark">D</span><span>DevSpace</span></a>
       <p class="sidebar-label">TEAM SPACE</p>
@@ -22,7 +22,6 @@
         <a class="sidebar-logout" href="index.html">Log out</a>
       </div>
     </aside>
-
     <div class="app-main">
 
   <main class="page-shell">
@@ -40,10 +39,36 @@
       <article class="stat-card"><span class="stat-label">Open tasks</span><strong>12</strong><span class="stat-note">across all projects</span></article>
       <article class="stat-card"><span class="stat-label">Completed this week</span><strong>8</strong><span class="stat-note">by the whole team</span></article>
     </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">A quick look</p><h2>Your projects</h2></div>
+        <a class="text-link" href="projects.html">See all <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-icon icon-green">CM</div>
+          <div class="project-info"><h3><a href="project-details.html">Client portal</a></h3><p>A calmer way to keep client work in one place.</p><div class="progress-track"><span style="width: 68%"></span></div><small>68% complete</small></div>
+          <span class="status-pill status-active">In progress</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon icon-orange">DS</div>
+          <div class="project-info"><h3><a href="project-details.html">DevSpace</a></h3><p>A simple home for a small development team.</p><div class="progress-track"><span style="width: 35%"></span></div><small>35% complete</small></div>
+          <span class="status-pill status-planning">Planning</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon icon-purple">MA</div>
+          <div class="project-info"><h3><a href="project-details.html">Mobile app</a></h3><p>A simple app for local bookings.</p><div class="progress-track"><span style="width: 82%"></span></div><small>82% complete</small></div>
+          <span class="status-pill status-active">In progress</span>
+        </article>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer"><span>DevSpace</span></footer>
-  </div>    
+    </div>
+  </div>
 </body>
 </html>
 
