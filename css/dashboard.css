@@ -27,3 +27,27 @@
   gap: 16px;
   border-bottom: 1px solid var(--line);
 }
+
+.project-card:last-child {
+  border-bottom: 0;
+}
+
+.project-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.project-info h3 {
+  margin-bottom: 1px;
+}
+
+.project-info p {
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+.project-info small {
+  color: var(--muted);
+  font-size: .71rem;
+}
