@@ -51,3 +51,24 @@
   color: var(--muted);
   font-size: .71rem;
 }
+
+.project-info .progress-track {
+  max-width: 260px;
+}
+
+.project-card h3 a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .welcome-row {
+    align-items: flex-start;
+  }
+  .tip-panel {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .tip-panel .text-link {
+    margin-left: 54px;
+  }
+}
