@@ -1,0 +1,29 @@
+.welcome-row {
+  margin-bottom: 28px;
+}
+
+.welcome-row .muted, .page-intro .muted {
+  margin-bottom: 0;
+}
+
+.content-section {
+  margin-top: 40px;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.project-card {
+  min-height: 108px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
