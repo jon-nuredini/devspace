@@ -72,3 +72,31 @@
     margin-left: 54px;
   }
 }
+
+@media (max-width: 520px) {
+  .welcome-row, .page-intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .welcome-row .button {
+    width: 100%;
+  }
+  .project-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 11px;
+  }
+  .project-info {
+    flex-basis: calc(100% - 56px);
+  }
+  .project-card > .status-pill {
+    margin-left: 51px;
+  }
+  .tip-panel {
+    padding: 16px;
+  }
+  .tip-panel .text-link {
+    margin-left: 0;
+  }
+}
