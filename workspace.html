@@ -8,4 +8,78 @@
 <body>
     
 </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevSpace | Workspace</title>
+  <link rel="stylesheet" href="css/workspace.css">
+  <script src="js/workspace.js" defer></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="app-sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span><span>DevSpace</span></a>
+      <p class="sidebar-label">TEAM SPACE</p>
+      <nav class="sidebar-nav" aria-label="Workspace navigation">
+        <a class="sidebar-link" href="dashboard.html"><span class="sidebar-icon">O</span><span>Overview</span></a>
+        <a class="sidebar-link" href="projects.html"><span class="sidebar-icon">P</span><span>Projects</span></a>
+        <a class="sidebar-link active" href="workspace.html"><span class="sidebar-icon">W</span><span>Workspace</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-user"><span class="user-avatar">AM</span><span><strong>Alex Morgan</strong><small>Project admin</small></span></div>
+        <a class="sidebar-logout" href="index.html">Log out</a>
+      </div>
+    </aside>
+    <div class="app-main">
+
+  <main class="page-shell">
+    <section class="page-intro workspace-intro">
+      <div><p class="eyebrow">PROJECT / WORKSPACE</p><h1 id="workspace-name">DevSpace</h1><p class="muted">One shared place for the team's work.</p></div>
+      <button class="button button-primary" id="show-task-form" type="button">+ Add task</button>
+    </section>
+
+    <div class="workspace-selector">
+      <label class="filter-label" for="project-select">Select project</label>
+      <select class="text-input filter-select" id="project-select">
+        <option value="devspace">DevSpace</option>
+        <option value="client-portal">Client portal</option>
+        <option value="mobile-app">Mobile app</option>
+      </select>
+    </div>
+
+    <form class="new-task-form" id="new-task-form" hidden>
+      <label for="task-title">Task name</label>
+      <input class="text-input" id="task-title" name="task-title" type="text" required placeholder="e.g. Build the project page">
+      <button class="button button-primary" type="submit">Add task</button>
+      <button class="button button-light" id="cancel-task" type="button">Cancel</button>
+    </form>
+
+    <section class="board-toolbar" aria-label="Task filters">
+      <div><h2>Project tasks</h2><p class="muted" id="workspace-description">Tasks and owners for DevSpace.</p></div>
+      <label class="filter-label" for="task-filter">Filter by status</label>
+      <select class="text-input filter-select" id="task-filter">
+        <option value="all">All tasks</option><option value="todo">To do</option><option value="progress">In progress</option><option value="done">Done</option>
+      </select>
+    </section>
+
+    <section class="task-board" id="task-board" aria-label="Project tasks">
+      <article class="task-card" data-task-status="todo"><div class="task-card-top"><span class="task-type">PLAN</span><span class="task-dots" aria-hidden="true">•••</span></div><h3>Set up the project structure</h3><p class="muted">Create the pages and connect them.</p><div class="task-meta"><span class="avatar avatar-green">AM</span><span class="muted">Alex Morgan</span><span class="muted">Dec 2</span></div></article>
+      <article class="task-card" data-task-status="progress"><div class="task-card-top"><span class="task-type">DESIGN</span><span class="task-dots" aria-hidden="true">•••</span></div><h3>Choose the colours and type</h3><p class="muted">Use the same style on every page.</p><div class="task-meta"><span class="avatar avatar-orange">JC</span><span class="muted">Jamie Carter</span><span class="muted">Dec 4</span></div></article>
+      <article class="task-card" data-task-status="progress"><div class="task-card-top"><span class="task-type">FRONTEND</span><span class="task-dots" aria-hidden="true">•••</span></div><h3>Build the project cards</h3><p class="muted">Show each name, status and progress.</p><div class="task-meta"><span class="avatar avatar-green">AM</span><span class="muted">Alex Morgan</span><span class="muted">Dec 7</span></div></article>
+      <article class="task-card" data-task-status="done"><div class="task-card-top"><span class="task-type">RESEARCH</span><span class="task-dots" aria-hidden="true">•••</span></div><h3>Agree on the project requirements</h3><p class="muted">Decide what belongs in Phase 1.</p><div class="task-meta"><span class="avatar avatar-orange">JC</span><span class="muted">Jamie Carter</span><span class="muted">Done</span></div></article>
+      <article class="task-card" data-project="client-portal" data-task-status="progress" hidden><div class="task-card-top"><span class="task-type">DESIGN</span></div><h3>Design the dashboard layout</h3><p class="muted">Create a clear view of client updates.</p><div class="task-meta"><span class="avatar avatar-green">AM</span><span class="muted">Alex Morgan</span><span class="muted">Dec 5</span></div></article>
+      <article class="task-card" data-project="client-portal" data-task-status="todo" hidden><div class="task-card-top"><span class="task-type">CONTENT</span></div><h3>Prepare client feedback</h3><p class="muted">Gather notes from the team.</p><div class="task-meta"><span class="avatar avatar-orange">JC</span><span class="muted">Jamie Carter</span><span class="muted">Dec 9</span></div></article>
+      <article class="task-card" data-project="mobile-app" data-task-status="todo" hidden><div class="task-card-top"><span class="task-type">PLAN</span></div><h3>Plan the booking flow</h3><p class="muted">Outline the steps for making a booking.</p><div class="task-meta"><span class="avatar avatar-green">AM</span><span class="muted">Alex Morgan</span><span class="muted">Dec 8</span></div></article>
+      <article class="task-card" data-project="mobile-app" data-task-status="progress" hidden><div class="task-card-top"><span class="task-type">DESIGN</span></div><h3>Sketch the mobile screens</h3><p class="muted">Prepare the main screens for review.</p><div class="task-meta"><span class="avatar avatar-orange">JC</span><span class="muted">Jamie Carter</span><span class="muted">Dec 10</span></div></article>
+      <p class="empty-message" id="no-tasks" hidden>No tasks match this selection.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>DevSpace</span></footer>
+    </div>
+  </div>
+</body>
 </html>
+
