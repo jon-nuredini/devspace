@@ -1,0 +1,272 @@
+
+:root {
+    --ink: #17243a;
+    --muted: #68768d;
+    --paper: #f1f4fa;
+    --white: #fff;
+    --line: #dce3ef;
+    --accent: #315bd6;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1, h2, h3 {
+    letter-spacing: -.035em;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 4vw, 2.65rem);
+    line-height: 1.15;
+}
+
+
+.muted {
+    color: var(--muted);
+}
+
+.eyebrow {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+
+.site-header {
+    min-height: 72px;
+    padding: 0 max(5vw, 24px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: rgba(255,255,255,.94);
+    border-bottom: 1px solid var(--line);
+}
+
+.auth-header {
+    justify-content: space-between;
+}
+
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.08rem;
+    font-weight: 750;
+    letter-spacing: -.04em;
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: var(--ink);
+    border-radius: 11px;
+    font-size: .95rem;
+    font-weight: 750;
+}
+
+
+.text-link {
+    color: var(--accent);
+    font-size: .86rem;
+    font-weight: 650;
+}
+
+.text-link:hover {
+    color: #2445aa;
+}
+
+
+.auth-shell {
+    min-height: calc(100vh - 134px);
+    padding: 40px 20px 52px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+
+.auth-card {
+    width: min(430px, 100%);
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 12px 36px rgba(23,36,58,.07);
+}
+
+.auth-card h1 {
+    font-size: 1.95rem;
+}
+
+.auth-card > .muted {
+    margin-bottom: 23px;
+}
+
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.auth-form > label:not(.check-row) {
+    margin-top: 5px;
+    font-size: .8rem;
+    font-weight: 650;
+}
+
+
+.text-input {
+    min-height: 42px;
+    padding: 10px 12px;
+    color: var(--ink);
+    background: white;
+    border: 1px solid #d4ddeb;
+    border-radius: 9px;
+    outline: none;
+}
+
+.text-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(49,91,214,.13);
+}
+
+.auth-form .text-input {
+    width: 100%;
+}
+
+
+.password-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-row .text-input {
+    padding-right: 62px;
+}
+
+.show-password {
+    position: absolute;
+    right: 10px;
+    padding: 5px;
+    color: var(--accent);
+    background: transparent;
+    border: 0;
+    font-size: .76rem;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+
+.button {
+    min-height: 42px;
+    padding: 10px 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 10px;
+    font-size: .88rem;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background .15s ease, transform .15s ease;
+}
+
+.button:hover {
+    transform: translateY(-1px);
+}
+
+.button-primary {
+    color: white;
+    background: var(--accent);
+}
+
+.button-primary:hover {
+    background: #2445aa;
+}
+
+.button-full {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.auth-switch {
+    margin: 15px 0 0;
+    color: var(--muted);
+    text-align: center;
+    font-size: .82rem;
+}
+
+.auth-switch a {
+    color: var(--accent);
+    font-weight: 650;
+}
+
+.site-footer {
+    min-height: 62px;
+    padding: 17px max(5vw, 24px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #8591a4;
+    border-top: 1px solid var(--line);
+    font-size: .76rem;
+}
+@media (max-width: 760px) {
+    .site-header {
+        min-height: 66px;
+        flex-wrap: wrap;
+        padding: 11px 5%;
+    }
+}
+
+@media (max-width: 520px) {
+    .auth-shell {
+        padding: 24px 16px 40px;
+    }
+
+    .auth-card {
+        padding: 22px 18px;
+    }
+
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
