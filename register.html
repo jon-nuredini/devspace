@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevSpace | Create account</title>
+
+    <link rel="stylesheet" href="css/register.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    
+    <header class="site-header auth-header">
+
+        <a class="brand" href="index.html">
+
+            <span class="brand-mark">D</span>
+            <span>DevSpace</span>
+
+        </a>
+
+        <a class="text-link" href="login.html">
+            Log in
+        </a>
+
+    </header>
+
+
+    
+    <main class="auth-shell">
+
+        <section class="auth-card">
+
+            <p class="eyebrow">
+                GET STARTED
+            </p>
+
+            <h1>Create your account</h1>
+
+            <p class="muted">
+                Bring your team's work together in DevSpace.
+            </p>
+
+
+            <form class="auth-form" data-open-workspace>
+
+            
+                <label for="register-name">
+                    Full name
+                </label>
+
+                <input
+                    class="text-input"
+                    id="register-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Alex Morgan"
+                >
+
+
+                
+                <label for="register-email">
+                    Email address
+                </label>
+
+                <input
+                    class="text-input"
+                    id="register-email"
+                    name="email"
+                    type="text"
+                    autocomplete="email"
+                    placeholder="Email address"
+                >
+
+
+        
+                <label for="register-role">
+                    Your role
+                </label>
+
+                <select
+                    class="text-input"
+                    id="register-role"
+                    name="role"
+                >
+
+                    <option value="">
+                        Choose a role
+                    </option>
+
+                    <option value="admin">
+                        Project admin
+                    </option>
+
+                    <option value="member">
+                        Team member
+                    </option>
+
+                </select>
+
+
+            
+                <label for="register-password">
+                    Password
+                </label>
+
+                <div class="password-row">
+
+                    <input
+                        class="text-input"
+                        id="register-password"
+                        name="password"
+                        type="password"
+                        autocomplete="new-password"
+                        placeholder="Enter a password"
+                    >
+
+                    <button
+                        class="show-password"
+                        type="button"
+                        data-password-target="register-password"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+
+        
+                <button
+                    class="button button-primary button-full"
+                    type="submit"
+                >
+                    Create account
+                </button>
+
+            </form>
+
+
+        
+            <p class="auth-switch">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Sign in
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    
+    <footer class="site-footer">
+
+        <span>DevSpace</span>
+
+    </footer>
+
+</body>
+</html>
