@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevSpace | Projects</title>
+  <link rel="stylesheet" href="css/projects.css">
+  <script src="js/projects.js" defer></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="app-sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span><span>DevSpace</span></a>
+      <p class="sidebar-label">TEAM SPACE</p>
+      <nav class="sidebar-nav" aria-label="Workspace navigation">
+        <a class="sidebar-link" href="dashboard.html"><span class="sidebar-icon">O</span><span>Overview</span></a>
+        <a class="sidebar-link active" href="projects.html"><span class="sidebar-icon">P</span><span>Projects</span></a>
+        <a class="sidebar-link" href="workspace.html"><span class="sidebar-icon">W</span><span>Workspace</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-user"><span class="user-avatar">AM</span><span><strong>Alex Morgan</strong><small>Project admin</small></span></div>
+        <a class="sidebar-logout" href="index.html">Log out</a>
+      </div>
+    </aside>
+    <div class="app-main">
+
+  <main class="page-shell">
+    <section class="page-intro">
+      <div><p class="eyebrow">TEAM SPACE</p><h1>Projects</h1><p class="muted">A clear view of what the team is building.</p></div>
+      <button class="button button-primary" id="open-project-dialog" type="button">+ New project</button>
+    </section>
+
+    <section class="project-controls" aria-label="Search projects">
+      <label class="search-label" for="project-search">Find a project</label>
+      <input id="project-search" class="text-input search-input" type="search" placeholder="Search by project name">
+      <a class="button button-primary" href="workspace.html">Open workspace</a>
+    </section>
+
+    <section class="project-grid" id="project-list" aria-label="Project list">
+      <article class="project-tile" data-project-name="client portal">
+        <div class="tile-top"><div class="project-icon icon-green">CM</div><span class="status-pill status-active">In progress</span></div>
+        <p class="eyebrow">WEB PROJECT</p><h2><a class="project-detail-link" href="project-details.html">Client portal</a></h2>
+        <p class="muted">A shared place for client updates and files.</p>
+        <div class="tile-bottom"><div class="avatar-stack" aria-label="Alex Morgan, Jamie Carter and Taylor Reed"><span>AM</span><span>JC</span><span>TR</span></div><span class="muted">8 tasks</span></div>
+        <div class="progress-track"><span style="width: 68%"></span></div>
+      </article>
+      <article class="project-tile" data-project-name="devspace">
+        <div class="tile-top"><div class="project-icon icon-orange">DS</div><span class="status-pill status-planning">Planning</span></div>
+        <p class="eyebrow">WEB PROJECT</p><h2><a class="project-detail-link" href="project-details.html">DevSpace</a></h2>
+        <p class="muted">A workspace for keeping projects and team tasks together.</p>
+        <div class="tile-bottom"><div class="avatar-stack" aria-label="Alex Morgan and Jamie Carter"><span>AM</span><span>JC</span></div><span class="muted">12 tasks</span></div>
+        <div class="progress-track"><span style="width: 35%"></span></div>
+      </article>
+      <article class="project-tile" data-project-name="mobile app">
+        <div class="tile-top"><div class="project-icon icon-purple">MA</div><span class="status-pill status-active">In progress</span></div>
+        <p class="eyebrow">MOBILE APP</p><h2><a class="project-detail-link" href="project-details.html">Mobile app</a></h2>
+        <p class="muted">A simple way to find and book local services.</p>
+        <div class="tile-bottom"><div class="avatar-stack" aria-label="Alex Morgan, Jamie Carter, Taylor Reed and Casey Brooks"><span>AM</span><span>JC</span><span>TR</span><span>CB</span></div><span class="muted">16 tasks</span></div>
+        <div class="progress-track"><span style="width: 82%"></span></div>
+      </article>
+      <p class="empty-message" id="no-projects" hidden>No projects match that name.</p>
+    </section>
+  </main>
+
+  <div class="project-overlay" id="project-dialog" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title" hidden>
+    <div class="project-dialog">
+    <form id="new-project-form">
+      <div class="dialog-heading"><div><p class="eyebrow">TEAM SPACE</p><h2 id="project-dialog-title">Create a project</h2></div><button class="dialog-close" type="button" id="close-project-dialog" aria-label="Close">&times;</button></div>
+      <label for="project-name">Project name</label>
+      <input class="text-input" id="project-name" maxlength="80" required>
+      <label for="project-description">Description</label>
+      <textarea class="text-input" id="project-description" rows="3" maxlength="200" placeholder="What is this project about?"></textarea>
+      <div class="dialog-actions"><button class="button button-light" type="button" id="cancel-project">Cancel</button><button class="button button-primary" type="submit">Create project</button></div>
+    </form>
+    </div>
+  </div>
+
+  <footer class="site-footer"><span>DevSpace</span></footer>
+    </div>
+  </div>
+</body>
+</html>
+
